@@ -1,0 +1,17 @@
+<?php
+session_start();
+
+if(!isset($_SESSION['admin'])){
+header("Location: ../login.php");
+}
+?>
+
+<h1>Admin Dashboard</h1>
+
+<a href="manage_volunteers.php">Volunteers</a>
+
+<a href="manage_applications.php">Training Applications</a>
+
+<a href="manage_donations.php">Donations</a>
+
+<a href="manage_gallery.php">Gallery</a>
